@@ -7,7 +7,6 @@ This tool is intended for researchers, chemists, and laboratory technicians work
 In this wiki, you can find detailed information on:
 
 - How the tool computes basic SPME parameters before performing a BBD DoE.
-- Guidance on selecting appropriate compounds and fibers.
 - References to relevant literature and methodologies.
 
 Whether you are new to SPME or experienced with design of experiments (DoE), this wiki will help you get the most out of SPME-DoEjo.

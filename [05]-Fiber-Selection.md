@@ -38,16 +38,3 @@ with transition thresholds at XLogP ≈ 3.0, 1.5, and 1.0. This quantitative map
 [**β**] SPME for GC Analysis, Getting Started with Solid Phase Microextraction, Supelcro [PDF](http://www.supelco.com.tw/C-01-SPME-FIber.pdf).
 
 [**γ**] C. Lancioni, C. Castells, R. Candal, M. Tascon, Headspace solid-phase microextraction: Fundamentals and recent advances, Advances in Sample Preparation, Volume 3, 2022, 100035, [DOI](https://doi.org/10.1016/j.sampre.2022.100035).
-
----
-
-### Index
-
-❓[Home](Home.md)\
-❓[How does DoEjo compute the **Agitation Rate** parameter? 
-](agitation_rate.md)\
-❓[How does DoEjo compute the **Extraction Temperature** parameter? ](extraction_temperature.md)\
-❓[How does DoEjo compute the **Extraction Time** parameter?](extraction_time.md)\
-❓[How does DoEjo compute the **Salt Addition** parameter? ](salt_addition.md)\
-✅[How does DoEjo perform **Fiber Selection**?](fiber_selection.md)\
-❓[Information about **BBD Center Points**](bbd_centers.md)

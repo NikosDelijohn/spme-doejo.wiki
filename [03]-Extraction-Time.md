@@ -1,5 +1,6 @@
 ## How does DoEjo compute the `Extraction Time` parameter? 
 The extraction time thresholds are based on diffusion-limited mass transfer described by the Stokes-Einstein relation:
+
 $$
 D = \frac{k_BT}{6\pi\eta r}
 $$
